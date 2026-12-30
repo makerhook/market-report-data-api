@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://makerhook.com"><img src="images/banner.png" alt="Market Report Data API by Makerhook" width="100%"></a>
+  <a href="https://makerhook.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=market-report-data-api"><img src="images/banner.png" alt="Market Report Data API by Makerhook" width="100%"></a>
 </p>
 
 # Market Report Data API
 
-[![Get API key](https://img.shields.io/badge/Makerhook-Get%20an%20API%20key-111827)](https://makerhook.com/en/account) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://makerhook.com/en/api-mcp/reference) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Get API key](https://img.shields.io/badge/Makerhook-Get%20an%20API%20key-111827)](https://makerhook.com/en/account?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Makerhook Market Report Data API** reads the figures of the reports you bought as “PDF + sources”: the list of tables and charts, the exact values of each with its unit and source, and the publications cited.
 
@@ -38,9 +38,9 @@ Use it to feed a dashboard, a spreadsheet or a model with sourced market figures
 
 ## How it works
 
-1. **[Create a Makerhook account](https://makerhook.com/en/account)** and copy your API key from [your account](https://makerhook.com/en/account/mcp).
+1. **[Create a Makerhook account](https://makerhook.com/en/account?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api)** and copy your API key from [your account](https://makerhook.com/en/account/mcp?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api).
 2. **Call `https://api.makerhook.com`** with the header `Authorization: Bearer YOUR_API_KEY`.
-3. **Use the result** in your app, or give the same data to your AI assistant with the [MCP server](https://makerhook.com/en/api-mcp).
+3. **Use the result** in your app, or give the same data to your AI assistant with the [MCP server](https://makerhook.com/en/api-mcp?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api).
 
 ```bash
 export MAKERHOOK_API_KEY="your-api-key"
@@ -52,7 +52,7 @@ pip install requests        # Python
 
 Reports bought by the logged-in customer or shared with them, most recent first: licence, dates, state of access, languages that can be read, formula bought (pdf or pdf_sources) and, for a PDF-only report, the page to complete it (upgrade_url). Start here to get the report identifiers.
 
-`GET https://api.makerhook.com/v1/account/reports` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/account/reports` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api)
 
 ### Request parameters
 
@@ -198,7 +198,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 Tables and charts of a report bought: title, unit, columns and page. Read the figures with `GET /v1/account/reports/{report}/tables/{table}`.
 
-`GET https://api.makerhook.com/v1/account/reports/{report}/tables` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/account/reports/{report}/tables` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api)
 
 ### Request parameters
 
@@ -332,7 +332,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 Exact figures of one table or chart of a report bought, with its unit and source. Columns, rows and years can be filtered to return only what is needed.
 
-`GET https://api.makerhook.com/v1/account/reports/{report}/tables/{table}` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/account/reports/{report}/tables/{table}` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api)
 
 ### Request parameters
 
@@ -501,7 +501,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 Sources cited by a report bought, with their publisher and the tables that use them.
 
-`GET https://api.makerhook.com/v1/account/reports/{report}/sources` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/account/reports/{report}/sources` · **Included with your reports** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api)
 
 ### Request parameters
 
@@ -642,11 +642,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-[Create a Makerhook account](https://makerhook.com/en/account), copy your API key from [your account](https://makerhook.com/en/account/mcp) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://api.makerhook.com`.
+[Create a Makerhook account](https://makerhook.com/en/account?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api), copy your API key from [your account](https://makerhook.com/en/account/mcp?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://api.makerhook.com`.
 
 ### How much does it cost?
 
-Nothing on top of the reports you bought. The API doesn't use credits. Reports are bought on the site, at the price shown on each report page, excluding VAT. See [Makerhook pricing](https://makerhook.com/en/offers).
+Nothing on top of the reports you bought. The API doesn't use credits. Reports are bought on the site, at the price shown on each report page, excluding VAT. See [Makerhook pricing](https://makerhook.com/en/offers?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api).
 
 ### Which reports can be read?
 
@@ -683,19 +683,19 @@ Any language that can make an HTTP request. This README shows Python and TypeScr
 
 ## Support
 
-- 📚 Read the [API reference](https://makerhook.com/en/api-mcp/reference).
+- 📚 Read the [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api).
 - ✉️ Write to [contact@makerhook.com](mailto:contact@makerhook.com).
-- 🔑 [Get your API key](https://makerhook.com/en/account).
+- 🔑 [Get your API key](https://makerhook.com/en/account?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api).
 
 ---
 
 <p align="center">
-  <a href="https://makerhook.com">
+  <a href="https://makerhook.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=market-report-data-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Makerhook" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://makerhook.com">Makerhook</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://makerhook.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=market-report-data-api">Makerhook</a>. Examples are released under the MIT license.</sub>
 </p>

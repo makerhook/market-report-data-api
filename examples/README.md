@@ -35,4 +35,4 @@ export MAKERHOOK_API_KEY="your-api-key"   # https://makerhook.com/en/account
 | Node.js | [`nodejs/read_table.mjs`](nodejs/read_table.mjs) |
 | Node.js | [`nodejs/list_sources.mjs`](nodejs/list_sources.mjs) |
 
-Questions? Read the [API reference](https://makerhook.com/en/api-mcp/reference).
+Questions? Read the [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=market-report-data-api).
